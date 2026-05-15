@@ -1,0 +1,324 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #3f86d7;
+    color: white;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    color: #00b4d8;
+}
+header{
+    background: #0d1b2a;
+    color: white;
+    padding: 15px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #00b4d8;
+}
+
+
+.hero{
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url("https://images.unsplash.com/photo-1498050108023-c5249f4df085")
+    center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    color: white;
+    padding: 20px;
+}
+
+.hero-text h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero-text p{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.btn{
+    background: #00b4d8;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover{
+    background: #0077b6;
+}
+
+.services{
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.service-container{
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card{
+    background: #f4f4f4;
+    padding: 30px;
+    width: 300px;
+    border-radius: 10px;
+}
+
+
+.page{
+    padding: 60px 40px;
+}
+
+.page h1{
+    margin-bottom: 20px;
+}
+
+.page h2{
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td{
+    border: 1px solid #ccc;
+}
+
+th, td{
+    padding: 15px;
+    text-align: center;
+}
+
+th{
+    background: #0d1b2a;
+    color: white;
+}
+
+.about-image img {
+  width: 350px;
+  border-radius: 10px;
+}
+
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+}
+
+input,
+textarea{
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+button{
+    background: #0d1b2a;
+    color: white;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #0077b6;
+}
+
+
+footer{
+    background: #0d1b2a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.socials{
+    margin-top: 10px;
+}
+
+.socials a{
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+
+@media(max-width:768px){
+
+    header{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul{
+        flex-direction: column;
+        margin-top: 15px;
+    }
+
+    .hero-text h1{
+        font-size: 35px;
+    }
+
+    .service-container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+   /* TEAM CONTAINER */
+.team-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+/* TEAM CARD */
+.team-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+}
+
+/* IMAGE */
+.team-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* TEXT */
+.team-info h3 {
+  color: #0a1f44;
+  margin-bottom: 8px;
+  font-size: 24px;
+}
+
+.team-info p {
+  color: #555;
+  font-size: 16px;
+}
+}
+home-footer {
+  background: #08162e;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.home-social {
+  margin-bottom: 20px;
+}
+
+.home-social a {
+  display: inline-block;
+  width: 45px;
+  height: 45px;
+  line-height: 45px;
+  margin: 8px;
+  border-radius: 50%;
+  background: white;
+  color: #0a1f44;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.home-social a:hover {
+  background: #4da6ff;
+  color: white;
+  transform: scale(1.1);
+}
+
+.home-address p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.home-map {
+  margin-top: 25px;
+  border-radius: 10px;
+  overflow: hidden;
+}
